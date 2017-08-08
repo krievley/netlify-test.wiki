@@ -14,6 +14,12 @@ Will need team training on this Netlify and Jekyll.
 GitHub account with private repository: $7 - $21+/user.
 Time to train on Markdown, Netlify, and Jekyll.
 
+## Requirements
+1. GitHub Account
+1. Ruby
+1. Jekyll
+1. Netlify Dashboard
+
 ## Installation
 1. Install Ruby on local computer if not already installed.
 1. Begin a Jekyll project.
