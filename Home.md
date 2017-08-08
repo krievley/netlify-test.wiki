@@ -1,13 +1,16 @@
-# Purpose/Scope
+# Overview
+Overall using Jekyll and Netlify was very easy. Jekyll was installed as a ruby package, and Netlify can be added by including a single css file and js file on the page you wish the CMS to reside. That being said, you need a dedicated GitHub account for each user, which could get pricey depending on the organization size. I am also concerned that data is being saved in a publicly accessible way. Some research should be conducted to find the best way of security the data files from the public.
+
+## Purpose/Scope
 This repository will be used to test the Netlify CMS with Jekyll and GitHub pages. 
 
-# Limitations
+## Limitations
 Media files do not save locally.
 Files save in the markdown language.
 Must use a front end framework like Jekyll to render markdown into html.
 Will need team training on this Netlify and Jekyll.
 
-# Costs
-GitHub account with private repository: $7 - $21+
+## Costs
+GitHub account with private repository: $7 - $21+/user.
 Time to train on Markdown, Netlify, and Jekyll.
 
